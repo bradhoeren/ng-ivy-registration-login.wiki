@@ -16,7 +16,7 @@ Welcome to the ng-ivy-registration-login wiki!
 * ng g interceptor ./_helpers/jwt
 
 ## guards
-* ng g guard ./_helpers/auth
+* ng g guard ./_helpers/auth --implements CanActivate
 
 ## models
 * ng g class ./_models/user
